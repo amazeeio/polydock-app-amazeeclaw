@@ -38,6 +38,14 @@ class PolydockAmazeeClawAiApp extends GenericPolydockAiApp implements HasAppInst
                 ->placeholder('e.g. kimi-k2.5')
                 ->maxLength(255)
                 ->helperText('Default model for OpenClaw amazee.ai behavior. Used when instance value is not set.'),
+            Forms\Components\Select::make('amazeeai_key_mode')
+                ->label('Amazee AI Key Mode')
+                ->options([
+                    'manual' => 'Inject keys manually / from request data',
+                    'auto' => 'Auto-generate keys via amazee.ai API',
+                ])
+                ->default('manual')
+                ->helperText('Choose whether to auto-generate AI keys using the Amazee AI backend, or inject them manually.'),
         ];
     }
 
@@ -48,6 +56,9 @@ class PolydockAmazeeClawAiApp extends GenericPolydockAiApp implements HasAppInst
             Infolists\Components\TextEntry::make('openclaw_default_model')
                 ->label('openClawDefaultModel')
                 ->placeholder('Not configured'),
+            Infolists\Components\TextEntry::make('amazeeai_key_mode')
+                ->label('Amazee AI Key Mode')
+                ->placeholder('Inject keys manually / from request data'),
         ];
     }
 
@@ -60,6 +71,14 @@ class PolydockAmazeeClawAiApp extends GenericPolydockAiApp implements HasAppInst
                 ->placeholder('e.g. kimi-k2.5')
                 ->maxLength(255)
                 ->helperText('Optional override for this specific instance.'),
+            Forms\Components\Select::make('amazeeai_key_mode')
+                ->label('Amazee AI Key Mode')
+                ->options([
+                    'manual' => 'Inject keys manually / from request data',
+                    'auto' => 'Auto-generate keys via amazee.ai API',
+                ])
+                ->default('manual')
+                ->helperText('Optional override for this specific instance.'),
         ];
     }
 
@@ -70,6 +89,9 @@ class PolydockAmazeeClawAiApp extends GenericPolydockAiApp implements HasAppInst
             Infolists\Components\TextEntry::make('openclaw_default_model')
                 ->label('openClawDefaultModel')
                 ->placeholder('Not configured'),
+            Infolists\Components\TextEntry::make('amazeeai_key_mode')
+                ->label('Amazee AI Key Mode')
+                ->placeholder('Inject keys manually / from request data'),
         ];
     }
 }

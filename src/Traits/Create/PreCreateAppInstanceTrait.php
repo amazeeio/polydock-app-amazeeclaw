@@ -30,9 +30,11 @@ trait PreCreateAppInstanceTrait
             $validateLagoonProjectId
         );
 
-        // Call the hook to extract AI credentials from the initial request data
-        if (method_exists($this, 'extractAiCredentialsFromHookData')) {
-            $this->extractAiCredentialsFromHookData($appInstance, $appInstance->config['request_data'] ?? []);
+        // Call the hook to extract AI credentials from the initial request data if in manual mode
+        if ($this->resolveAmazeeAiKeyMode($appInstance) === 'manual') {
+            if (method_exists($this, 'extractAiCredentialsFromHookData')) {
+                $this->extractAiCredentialsFromHookData($appInstance, $appInstance->config['request_data'] ?? []);
+            }
         }
 
         $projectName = $appInstance->getKeyValue('lagoon-project-name');

@@ -79,8 +79,16 @@ trait PostCreateAppInstanceTrait
                 $this->addOrUpdateLagoonProjectVariable($appInstance, 'AMAZEEAI_DEFAULT_MODEL', $amazeeClawDefaultModel, 'GLOBAL');
             }
 
-            // AI credentials are user/team-scoped and are injected at claim-time.
+            // AI credentials configuration
             if ($this->getRequiresAiInfrastructure()) {
+                $keyMode = $this->resolveAmazeeAiKeyMode($appInstance);
+                if ($keyMode === 'auto') {
+                    $this->info("{$functionName}: Auto-generating AI keys via amazee.ai API", $logContext);
+                    $this->setAmazeeAiBackendClientFromAppInstance($appInstance);
+                    $privateAiCredentials = $this->getPrivateAICredentialsFromBackend($appInstance);
+                    $appInstance->storeKeyValue('amazee-ai-generated-credentials', json_encode($privateAiCredentials) ?: '');
+                    $appInstance->save();
+                }
                 $this->provisionAndInjectManualAmazeeAiCredentials($appInstance, $logContext);
             }
         } catch (\Exception $e) {
