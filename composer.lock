@@ -856,16 +856,16 @@
         },
         {
             "name": "freedomtech-hosting/polydock-app-amazeeio-generic",
-            "version": "v0.1.14",
+            "version": "v0.1.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/amazeeio/polydock-app-amazeeio-generic.git",
-                "reference": "3a637cd3f32cd0ed7724f9c351d791a9203687c6"
+                "reference": "c64c39d6586ca134e2953d131183f8dadd27fc62"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/amazeeio/polydock-app-amazeeio-generic/zipball/3a637cd3f32cd0ed7724f9c351d791a9203687c6",
-                "reference": "3a637cd3f32cd0ed7724f9c351d791a9203687c6",
+                "url": "https://api.github.com/repos/amazeeio/polydock-app-amazeeio-generic/zipball/c64c39d6586ca134e2953d131183f8dadd27fc62",
+                "reference": "c64c39d6586ca134e2953d131183f8dadd27fc62",
                 "shasum": ""
             },
             "require": {
@@ -896,9 +896,9 @@
             "description": "Polydock App - amazee.io Generic",
             "support": {
                 "issues": "https://github.com/amazeeio/polydock-app-amazeeio-generic/issues",
-                "source": "https://github.com/amazeeio/polydock-app-amazeeio-generic/tree/v0.1.14"
+                "source": "https://github.com/amazeeio/polydock-app-amazeeio-generic/tree/v0.1.15"
             },
-            "time": "2026-05-29T11:52:08+00:00"
+            "time": "2026-06-13T10:30:43+00:00"
         },
         {
             "name": "fruitcake/php-cors",
@@ -3062,16 +3062,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.11.4",
+            "version": "3.12.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "e890471a3494740f7d9326d72ce6a8c559ffee60"
+                "reference": "6e7853a668c3107294aff38d42bf760ec02126b6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/e890471a3494740f7d9326d72ce6a8c559ffee60",
-                "reference": "e890471a3494740f7d9326d72ce6a8c559ffee60",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/6e7853a668c3107294aff38d42bf760ec02126b6",
+                "reference": "6e7853a668c3107294aff38d42bf760ec02126b6",
                 "shasum": ""
             },
             "require": {
@@ -3163,7 +3163,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-04-07T09:57:54+00:00"
+            "time": "2026-06-14T20:41:42+00:00"
         },
         {
             "name": "psr/cache",
