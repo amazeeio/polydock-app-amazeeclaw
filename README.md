@@ -1,3 +1,5 @@
+> **NOTE: Deprecated** — see the [polydock-engine](https://github.com/amazeeio/polydock-engine) repo.
+
 # Polydock App - AmazeeClaw AI
 
 This package provides the AmazeeClaw Polydock AI app implementation.
